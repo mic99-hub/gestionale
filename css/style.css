@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.scanner-container {
+  margin: 20px 0;
+  text-align: center;
+  border: 2px solid #007bff;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #eee;
+}
+
+#preview {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+#result {
+  font-weight: bold;
+  color: #e74c3c;
+  font-size: 1.2rem;
+  background: #fdf2f2;
+  padding: 8px 12px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+h2 {
+  margin: 25px 0 15px;
+  color: #2c3e50;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+}
+
+ul#savedList {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+ul#savedList li {
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  color: #2c3e50;
+  background: white;
+}
+
+ul#savedList li:last-child {
+  border-bottom: none;
+}
+
+button {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 25px auto 0;
+  padding: 14px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #c0392b;
+}
+
+/* Responsive per schermi piccoli */
+@media (max-width: 480px) {
+  .container {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  #preview {
+    max-width: 280px;
+  }
+
+  button {
+    padding: 12px;
+    font-size: 1rem;
+  }
+}
